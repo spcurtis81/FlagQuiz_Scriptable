@@ -1,0 +1,1999 @@
+{
+  "createdAt": "2025-10-06T14:32:16.689Z",
+  "totalPlayed": 134,
+  "correct": 110,
+  "streak": 0,
+  "bestStreak": 30,
+  "history": [
+    {
+      "ts": "2025-10-06T15:22:40.839Z",
+      "difficulty": "easy",
+      "correct": "Austria",
+      "selected": "Austria",
+      "options": [
+        "Sweden",
+        "Australia",
+        "Austria",
+        "Switzerland"
+      ],
+      "isCorrect": true
+    },
+    {
+      "ts": "2025-10-06T15:22:43.106Z",
+      "difficulty": "easy",
+      "correct": "Ukraine",
+      "selected": "Ukraine",
+      "options": [
+        "New Zealand",
+        "Ukraine",
+        "Denmark",
+        "Portugal"
+      ],
+      "isCorrect": true
+    },
+    {
+      "ts": "2025-10-06T15:22:45.206Z",
+      "difficulty": "easy",
+      "correct": "Brazil",
+      "selected": "Brazil",
+      "options": [
+        "Switzerland",
+        "Brazil",
+        "Sweden",
+        "Israel"
+      ],
+      "isCorrect": true
+    },
+    {
+      "ts": "2025-10-06T15:22:47.188Z",
+      "difficulty": "easy",
+      "correct": "Russia",
+      "selected": "Russia",
+      "options": [
+        "Russia",
+        "India",
+        "Ireland",
+        "Italy"
+      ],
+      "isCorrect": true
+    },
+    {
+      "ts": "2025-10-06T15:22:48.940Z",
+      "difficulty": "easy",
+      "correct": "Argentina",
+      "selected": "Argentina",
+      "options": [
+        "Argentina",
+        "Italy",
+        "Japan",
+        "Israel"
+      ],
+      "isCorrect": true
+    },
+    {
+      "ts": "2025-10-06T15:22:50.806Z",
+      "difficulty": "easy",
+      "correct": "Korea, South",
+      "selected": "Korea, South",
+      "options": [
+        "Denmark",
+        "Italy",
+        "Korea, South",
+        "Russia"
+      ],
+      "isCorrect": true
+    },
+    {
+      "ts": "2025-10-06T15:22:52.740Z",
+      "difficulty": "easy",
+      "correct": "New Zealand",
+      "selected": "New Zealand",
+      "options": [
+        "Denmark",
+        "Ukraine",
+        "New Zealand",
+        "Belgium"
+      ],
+      "isCorrect": true
+    },
+    {
+      "ts": "2025-10-06T15:22:55.388Z",
+      "difficulty": "easy",
+      "correct": "Poland",
+      "selected": "Poland",
+      "options": [
+        "Canada",
+        "Poland",
+        "Netherlands",
+        "Brazil"
+      ],
+      "isCorrect": true
+    },
+    {
+      "ts": "2025-10-06T15:22:57.524Z",
+      "difficulty": "easy",
+      "correct": "United Arab Emirates",
+      "selected": "United Arab Emirates",
+      "options": [
+        "Ireland",
+        "Korea, South",
+        "United Arab Emirates",
+        "Japan"
+      ],
+      "isCorrect": true
+    },
+    {
+      "ts": "2025-10-06T15:22:59.708Z",
+      "difficulty": "easy",
+      "correct": "Germany",
+      "selected": "Germany",
+      "options": [
+        "Germany",
+        "Japan",
+        "South Africa",
+        "United Kingdom"
+      ],
+      "isCorrect": true
+    },
+    {
+      "ts": "2025-10-06T15:23:01.656Z",
+      "difficulty": "easy",
+      "correct": "United Kingdom",
+      "selected": "United Arab Emirates",
+      "options": [
+        "United Arab Emirates",
+        "United Kingdom",
+        "Egypt",
+        "Australia"
+      ],
+      "isCorrect": false
+    },
+    {
+      "ts": "2025-10-06T15:23:07.208Z",
+      "difficulty": "hard",
+      "correct": "Barbados",
+      "selected": "Barbados",
+      "options": [
+        "Mauritania",
+        "Bhutan",
+        "Liechtenstein",
+        "Barbados"
+      ],
+      "isCorrect": true
+    },
+    {
+      "ts": "2025-10-06T15:23:09.476Z",
+      "difficulty": "hard",
+      "correct": "Equatorial Guinea",
+      "selected": "Equatorial Guinea",
+      "options": [
+        "Saint Lucia",
+        "Equatorial Guinea",
+        "Liechtenstein",
+        "Somalia"
+      ],
+      "isCorrect": true
+    },
+    {
+      "ts": "2025-10-06T15:23:13.426Z",
+      "difficulty": "hard",
+      "correct": "Kuwait",
+      "selected": "Qatar",
+      "options": [
+        "Liberia",
+        "Bahrain",
+        "Qatar",
+        "Kuwait"
+      ],
+      "isCorrect": false
+    },
+    {
+      "ts": "2025-10-06T15:23:27.004Z",
+      "difficulty": "hard",
+      "correct": "Saint Vincent and the Grenadines",
+      "selected": "Dominica",
+      "options": [
+        "Saint Vincent and the Grenadines",
+        "Dominica",
+        "Antigua and Barbuda",
+        "Mongolia"
+      ],
+      "isCorrect": false
+    },
+    {
+      "ts": "2025-10-06T15:23:52.388Z",
+      "difficulty": "hard",
+      "correct": "Qatar",
+      "selected": "Qatar",
+      "options": [
+        "Guinea",
+        "Tuvalu",
+        "Qatar",
+        "Guyana"
+      ],
+      "isCorrect": true
+    },
+    {
+      "ts": "2025-10-06T15:24:00.133Z",
+      "difficulty": "hard",
+      "correct": "Bolivia",
+      "selected": "Bolivia",
+      "options": [
+        "Bolivia",
+        "Tonga",
+        "Mongolia",
+        "Liechtenstein"
+      ],
+      "isCorrect": true
+    },
+    {
+      "ts": "2025-10-06T15:24:02.651Z",
+      "difficulty": "hard",
+      "correct": "Eswatini",
+      "selected": "Eswatini",
+      "options": [
+        "Laos",
+        "Eswatini",
+        "Gambia",
+        "Palau"
+      ],
+      "isCorrect": true
+    },
+    {
+      "ts": "2025-10-06T15:24:05.368Z",
+      "difficulty": "hard",
+      "correct": "Benin",
+      "selected": "Benin",
+      "options": [
+        "Luxembourg",
+        "Lebanon",
+        "Benin",
+        "Brunei"
+      ],
+      "isCorrect": true
+    },
+    {
+      "ts": "2025-10-06T15:24:08.152Z",
+      "difficulty": "hard",
+      "correct": "Samoa",
+      "selected": "Samoa",
+      "options": [
+        "Barbados",
+        "Samoa",
+        "Maldives",
+        "Andorra"
+      ],
+      "isCorrect": true
+    },
+    {
+      "ts": "2025-10-06T15:24:11.033Z",
+      "difficulty": "hard",
+      "correct": "Suriname",
+      "selected": "Suriname",
+      "options": [
+        "Micronesia",
+        "Suriname",
+        "Belize",
+        "Maldives"
+      ],
+      "isCorrect": true
+    },
+    {
+      "ts": "2025-10-06T15:24:14.770Z",
+      "difficulty": "hard",
+      "correct": "Brunei",
+      "selected": "Brunei",
+      "options": [
+        "Sao Tome and Principe",
+        "Bosnia and Herzegovina",
+        "Guyana",
+        "Brunei"
+      ],
+      "isCorrect": true
+    },
+    {
+      "ts": "2025-10-06T15:24:18.087Z",
+      "difficulty": "hard",
+      "correct": "Laos",
+      "selected": "Laos",
+      "options": [
+        "Cabo Verde",
+        "Tuvalu",
+        "Laos",
+        "Bahamas"
+      ],
+      "isCorrect": true
+    },
+    {
+      "ts": "2025-10-06T15:24:23.470Z",
+      "difficulty": "hard",
+      "correct": "Belize",
+      "selected": "Belize",
+      "options": [
+        "Lesotho",
+        "Benin",
+        "Belize",
+        "Cabo Verde"
+      ],
+      "isCorrect": true
+    },
+    {
+      "ts": "2025-10-06T15:24:25.972Z",
+      "difficulty": "hard",
+      "correct": "Mauritania",
+      "selected": "Mauritania",
+      "options": [
+        "Mauritania",
+        "Cabo Verde",
+        "Kiribati",
+        "Laos"
+      ],
+      "isCorrect": true
+    },
+    {
+      "ts": "2025-10-06T15:24:29.355Z",
+      "difficulty": "hard",
+      "correct": "Gabon",
+      "selected": "Gabon",
+      "options": [
+        "Cabo Verde",
+        "Kiribati",
+        "Laos",
+        "Gabon"
+      ],
+      "isCorrect": true
+    },
+    {
+      "ts": "2025-10-06T15:24:33.073Z",
+      "difficulty": "hard",
+      "correct": "Saint Kitts and Nevis",
+      "selected": "Saint Kitts and Nevis",
+      "options": [
+        "Equatorial Guinea",
+        "Bahrain",
+        "Solomon Islands",
+        "Saint Kitts and Nevis"
+      ],
+      "isCorrect": true
+    },
+    {
+      "ts": "2025-10-06T15:24:39.623Z",
+      "difficulty": "hard",
+      "correct": "Burundi",
+      "selected": "Burundi",
+      "options": [
+        "Tuvalu",
+        "Fiji",
+        "Burundi",
+        "Suriname"
+      ],
+      "isCorrect": true
+    },
+    {
+      "ts": "2025-10-06T15:24:42.974Z",
+      "difficulty": "hard",
+      "correct": "Togo",
+      "selected": "Togo",
+      "options": [
+        "Nauru",
+        "Barbados",
+        "Togo",
+        "Micronesia"
+      ],
+      "isCorrect": true
+    },
+    {
+      "ts": "2025-10-06T15:24:45.358Z",
+      "difficulty": "hard",
+      "correct": "Sao Tome and Principe",
+      "selected": "Saint Kitts and Nevis",
+      "options": [
+        "Saint Kitts and Nevis",
+        "Burundi",
+        "Sao Tome and Principe",
+        "Tuvalu"
+      ],
+      "isCorrect": false
+    },
+    {
+      "ts": "2025-10-06T15:24:50.025Z",
+      "difficulty": "hard",
+      "correct": "Bahamas",
+      "selected": "Maldives",
+      "options": [
+        "Tuvalu",
+        "Barbados",
+        "Bahamas",
+        "Maldives"
+      ],
+      "isCorrect": false
+    },
+    {
+      "ts": "2025-10-06T15:24:53.726Z",
+      "difficulty": "hard",
+      "correct": "Tuvalu",
+      "selected": "Tuvalu",
+      "options": [
+        "Marshall Islands",
+        "Saint Kitts and Nevis",
+        "Tuvalu",
+        "San Marino"
+      ],
+      "isCorrect": true
+    },
+    {
+      "ts": "2025-10-06T15:24:57.843Z",
+      "difficulty": "hard",
+      "correct": "Maldives",
+      "selected": "Kiribati",
+      "options": [
+        "Timor-Leste",
+        "Tuvalu",
+        "Maldives",
+        "Kiribati"
+      ],
+      "isCorrect": false
+    },
+    {
+      "ts": "2025-10-06T15:25:00.560Z",
+      "difficulty": "hard",
+      "correct": "San Marino",
+      "selected": "San Marino",
+      "options": [
+        "San Marino",
+        "Guinea",
+        "Vanuatu",
+        "Tonga"
+      ],
+      "isCorrect": true
+    },
+    {
+      "ts": "2025-10-06T15:25:09.295Z",
+      "difficulty": "hard",
+      "correct": "Timor-Leste",
+      "selected": "Timor-Leste",
+      "options": [
+        "Gabon",
+        "Grenada",
+        "Timor-Leste",
+        "Marshall Islands"
+      ],
+      "isCorrect": true
+    },
+    {
+      "ts": "2025-10-06T15:25:16.694Z",
+      "difficulty": "hard",
+      "correct": "Liberia",
+      "selected": "Liberia",
+      "options": [
+        "Liberia",
+        "Cabo Verde",
+        "Mauritius",
+        "Gabon"
+      ],
+      "isCorrect": true
+    },
+    {
+      "ts": "2025-10-06T15:25:30.766Z",
+      "difficulty": "medium",
+      "correct": "Ecuador",
+      "selected": "Belarus",
+      "options": [
+        "Belarus",
+        "Ecuador",
+        "Cambodia",
+        "Philippines"
+      ],
+      "isCorrect": false
+    },
+    {
+      "ts": "2025-10-06T15:26:41.634Z",
+      "difficulty": "medium",
+      "correct": "El Salvador",
+      "selected": "El Salvador",
+      "options": [
+        "Iceland",
+        "El Salvador",
+        "Panama",
+        "Thailand"
+      ],
+      "isCorrect": true
+    },
+    {
+      "ts": "2025-10-06T15:26:43.985Z",
+      "difficulty": "medium",
+      "correct": "Cyprus",
+      "selected": "Cyprus",
+      "options": [
+        "Cyprus",
+        "Azerbaijan",
+        "Uzbekistan",
+        "Iceland"
+      ],
+      "isCorrect": true
+    },
+    {
+      "ts": "2025-10-06T15:26:48.386Z",
+      "difficulty": "medium",
+      "correct": "Dominican Republic",
+      "selected": "Dominican Republic",
+      "options": [
+        "Montenegro",
+        "Jordan",
+        "Sri Lanka",
+        "Dominican Republic"
+      ],
+      "isCorrect": true
+    },
+    {
+      "ts": "2025-10-06T15:26:52.453Z",
+      "difficulty": "medium",
+      "correct": "Oman",
+      "selected": "Oman",
+      "options": [
+        "North Macedonia",
+        "Nigeria",
+        "Oman",
+        "Tajikistan"
+      ],
+      "isCorrect": true
+    },
+    {
+      "ts": "2025-10-06T15:26:57.270Z",
+      "difficulty": "medium",
+      "correct": "Albania",
+      "selected": "Albania",
+      "options": [
+        "Hungary",
+        "Congo, Democratic Republic of the",
+        "Cuba",
+        "Albania"
+      ],
+      "isCorrect": true
+    },
+    {
+      "ts": "2025-10-06T15:27:01.754Z",
+      "difficulty": "medium",
+      "correct": "Paraguay",
+      "selected": "Paraguay",
+      "options": [
+        "Paraguay",
+        "Jamaica",
+        "Trinidad and Tobago",
+        "Albania"
+      ],
+      "isCorrect": true
+    },
+    {
+      "ts": "2025-10-06T15:27:06.605Z",
+      "difficulty": "medium",
+      "correct": "Armenia",
+      "selected": "Armenia",
+      "options": [
+        "Armenia",
+        "Haiti",
+        "Zimbabwe",
+        "Serbia"
+      ],
+      "isCorrect": true
+    },
+    {
+      "ts": "2025-10-06T15:27:09.722Z",
+      "difficulty": "medium",
+      "correct": "Nicaragua",
+      "selected": "Nicaragua",
+      "options": [
+        "Colombia",
+        "Ethiopia",
+        "Nicaragua",
+        "Montenegro"
+      ],
+      "isCorrect": true
+    },
+    {
+      "ts": "2025-10-06T15:27:12.437Z",
+      "difficulty": "medium",
+      "correct": "Afghanistan",
+      "selected": "Afghanistan",
+      "options": [
+        "Cambodia",
+        "Namibia",
+        "Slovakia",
+        "Afghanistan"
+      ],
+      "isCorrect": true
+    },
+    {
+      "ts": "2025-10-06T15:27:15.156Z",
+      "difficulty": "medium",
+      "correct": "Zimbabwe",
+      "selected": "Uganda",
+      "options": [
+        "Albania",
+        "Uganda",
+        "Tanzania",
+        "Zimbabwe"
+      ],
+      "isCorrect": false
+    },
+    {
+      "ts": "2025-10-06T15:27:18.590Z",
+      "difficulty": "medium",
+      "correct": "Costa Rica",
+      "selected": "Costa Rica",
+      "options": [
+        "Cuba",
+        "Costa Rica",
+        "Cambodia",
+        "Sudan"
+      ],
+      "isCorrect": true
+    },
+    {
+      "ts": "2025-10-06T15:27:21.374Z",
+      "difficulty": "medium",
+      "correct": "Korea, North",
+      "selected": "Korea, North",
+      "options": [
+        "El Salvador",
+        "Korea, North",
+        "Nigeria",
+        "Zimbabwe"
+      ],
+      "isCorrect": true
+    },
+    {
+      "ts": "2025-10-06T15:27:25.886Z",
+      "difficulty": "medium",
+      "correct": "Central African Republic",
+      "selected": "Central African Republic",
+      "options": [
+        "Costa Rica",
+        "Honduras",
+        "Albania",
+        "Central African Republic"
+      ],
+      "isCorrect": true
+    },
+    {
+      "ts": "2025-10-06T15:27:28.224Z",
+      "difficulty": "medium",
+      "correct": "Mozambique",
+      "selected": "Mozambique",
+      "options": [
+        "Mozambique",
+        "Oman",
+        "Bulgaria",
+        "Ghana"
+      ],
+      "isCorrect": true
+    },
+    {
+      "ts": "2025-10-06T15:27:31.047Z",
+      "difficulty": "medium",
+      "correct": "Croatia",
+      "selected": "Croatia",
+      "options": [
+        "Colombia",
+        "Ethiopia",
+        "Croatia",
+        "Chad"
+      ],
+      "isCorrect": true
+    },
+    {
+      "ts": "2025-10-06T15:27:33.552Z",
+      "difficulty": "medium",
+      "correct": "Nigeria",
+      "selected": "Nigeria",
+      "options": [
+        "Nigeria",
+        "Tanzania",
+        "Thailand",
+        "Panama"
+      ],
+      "isCorrect": true
+    },
+    {
+      "ts": "2025-10-06T15:27:36.221Z",
+      "difficulty": "medium",
+      "correct": "Serbia",
+      "selected": "Serbia",
+      "options": [
+        "Senegal",
+        "Tunisia",
+        "Trinidad and Tobago",
+        "Serbia"
+      ],
+      "isCorrect": true
+    },
+    {
+      "ts": "2025-10-06T15:27:39.743Z",
+      "difficulty": "medium",
+      "correct": "Yemen",
+      "selected": "Yemen",
+      "options": [
+        "Tajikistan",
+        "Uzbekistan",
+        "Yemen",
+        "Madagascar"
+      ],
+      "isCorrect": true
+    },
+    {
+      "ts": "2025-10-06T15:27:42.446Z",
+      "difficulty": "medium",
+      "correct": "Slovenia",
+      "selected": "Slovenia",
+      "options": [
+        "Colombia",
+        "Malawi",
+        "Honduras",
+        "Slovenia"
+      ],
+      "isCorrect": true
+    },
+    {
+      "ts": "2025-10-06T15:27:44.698Z",
+      "difficulty": "medium",
+      "correct": "Singapore",
+      "selected": "Singapore",
+      "options": [
+        "Belarus",
+        "Singapore",
+        "Myanmar",
+        "Estonia"
+      ],
+      "isCorrect": true
+    },
+    {
+      "ts": "2025-10-06T15:27:47.000Z",
+      "difficulty": "medium",
+      "correct": "Morocco",
+      "selected": "Morocco",
+      "options": [
+        "Morocco",
+        "Uruguay",
+        "El Salvador",
+        "Ghana"
+      ],
+      "isCorrect": true
+    },
+    {
+      "ts": "2025-10-06T15:27:49.968Z",
+      "difficulty": "medium",
+      "correct": "Lithuania",
+      "selected": "Congo, Republic of the",
+      "options": [
+        "Congo, Republic of the",
+        "Philippines",
+        "Moldova",
+        "Lithuania"
+      ],
+      "isCorrect": false
+    },
+    {
+      "ts": "2025-10-06T15:27:55.239Z",
+      "difficulty": "hard",
+      "correct": "Liechtenstein",
+      "selected": "Liechtenstein",
+      "options": [
+        "Gambia",
+        "Liechtenstein",
+        "Nauru",
+        "Equatorial Guinea"
+      ],
+      "isCorrect": true
+    },
+    {
+      "ts": "2025-10-06T15:27:58.474Z",
+      "difficulty": "hard",
+      "correct": "Mauritius",
+      "selected": "Djibouti",
+      "options": [
+        "Mongolia",
+        "Mauritius",
+        "Djibouti",
+        "Benin"
+      ],
+      "isCorrect": false
+    },
+    {
+      "ts": "2025-10-06T15:28:03.209Z",
+      "difficulty": "hard",
+      "correct": "Comoros",
+      "selected": "Comoros",
+      "options": [
+        "Comoros",
+        "Tonga",
+        "Solomon Islands",
+        "Togo"
+      ],
+      "isCorrect": true
+    },
+    {
+      "ts": "2025-10-06T15:28:08.027Z",
+      "difficulty": "hard",
+      "correct": "Gambia",
+      "selected": "Burundi",
+      "options": [
+        "Eritrea",
+        "Burundi",
+        "Gambia",
+        "Djibouti"
+      ],
+      "isCorrect": false
+    },
+    {
+      "ts": "2025-10-06T15:28:10.711Z",
+      "difficulty": "hard",
+      "correct": "Somalia",
+      "selected": "Somalia",
+      "options": [
+        "Togo",
+        "Marshall Islands",
+        "Comoros",
+        "Somalia"
+      ],
+      "isCorrect": true
+    },
+    {
+      "ts": "2025-10-06T15:28:17.029Z",
+      "difficulty": "hard",
+      "correct": "Djibouti",
+      "selected": "Djibouti",
+      "options": [
+        "Bhutan",
+        "Kuwait",
+        "Mongolia",
+        "Djibouti"
+      ],
+      "isCorrect": true
+    },
+    {
+      "ts": "2025-10-06T15:28:19.214Z",
+      "difficulty": "hard",
+      "correct": "Vatican City",
+      "selected": "Vatican City",
+      "options": [
+        "Dominica",
+        "Vatican City",
+        "Guyana",
+        "Vanuatu"
+      ],
+      "isCorrect": true
+    },
+    {
+      "ts": "2025-10-06T15:28:23.481Z",
+      "difficulty": "hard",
+      "correct": "Guinea",
+      "selected": "Guinea",
+      "options": [
+        "Bosnia and Herzegovina",
+        "Antigua and Barbuda",
+        "Guinea",
+        "Nauru"
+      ],
+      "isCorrect": true
+    },
+    {
+      "ts": "2025-10-06T15:28:26.216Z",
+      "difficulty": "hard",
+      "correct": "Marshall Islands",
+      "selected": "Marshall Islands",
+      "options": [
+        "Guyana",
+        "Marshall Islands",
+        "Liberia",
+        "Benin"
+      ],
+      "isCorrect": true
+    },
+    {
+      "ts": "2025-10-06T15:28:28.366Z",
+      "difficulty": "hard",
+      "correct": "Lebanon",
+      "selected": "Lebanon",
+      "options": [
+        "Andorra",
+        "Lebanon",
+        "Bahrain",
+        "Barbados"
+      ],
+      "isCorrect": true
+    },
+    {
+      "ts": "2025-10-06T15:28:32.135Z",
+      "difficulty": "hard",
+      "correct": "Guyana",
+      "selected": "Guyana",
+      "options": [
+        "Saint Kitts and Nevis",
+        "Kiribati",
+        "Tuvalu",
+        "Guyana"
+      ],
+      "isCorrect": true
+    },
+    {
+      "ts": "2025-10-06T15:28:34.450Z",
+      "difficulty": "hard",
+      "correct": "Luxembourg",
+      "selected": "Luxembourg",
+      "options": [
+        "Eritrea",
+        "Seychelles",
+        "Luxembourg",
+        "Tuvalu"
+      ],
+      "isCorrect": true
+    },
+    {
+      "ts": "2025-10-06T15:28:38.867Z",
+      "difficulty": "hard",
+      "correct": "Grenada",
+      "selected": "Antigua and Barbuda",
+      "options": [
+        "Dominica",
+        "Liechtenstein",
+        "Antigua and Barbuda",
+        "Grenada"
+      ],
+      "isCorrect": false
+    },
+    {
+      "ts": "2025-10-06T15:28:42.600Z",
+      "difficulty": "hard",
+      "correct": "Mongolia",
+      "selected": "Mongolia",
+      "options": [
+        "Palau",
+        "Bosnia and Herzegovina",
+        "Mongolia",
+        "Fiji"
+      ],
+      "isCorrect": true
+    },
+    {
+      "ts": "2025-10-06T15:28:46.936Z",
+      "difficulty": "hard",
+      "correct": "Dominica",
+      "selected": "Kiribati",
+      "options": [
+        "Dominica",
+        "Nauru",
+        "Kiribati",
+        "Kuwait"
+      ],
+      "isCorrect": false
+    },
+    {
+      "ts": "2025-10-06T15:28:50.303Z",
+      "difficulty": "hard",
+      "correct": "Bhutan",
+      "selected": "Bhutan",
+      "options": [
+        "Liberia",
+        "Gambia",
+        "Barbados",
+        "Bhutan"
+      ],
+      "isCorrect": true
+    },
+    {
+      "ts": "2025-10-06T15:28:54.220Z",
+      "difficulty": "hard",
+      "correct": "Fiji",
+      "selected": "Samoa",
+      "options": [
+        "Fiji",
+        "Botswana",
+        "Bahrain",
+        "Samoa"
+      ],
+      "isCorrect": false
+    },
+    {
+      "ts": "2025-10-06T16:49:46.415Z",
+      "difficulty": "easy",
+      "correct": "Austria",
+      "selected": "Brazil",
+      "options": [
+        "Brazil",
+        "Israel",
+        "Egypt",
+        "Austria"
+      ],
+      "isCorrect": false
+    },
+    {
+      "ts": "2025-10-06T19:26:23.712Z",
+      "difficulty": "easy",
+      "correct": "Ireland",
+      "selected": "Ireland",
+      "options": [
+        "Ireland",
+        "Australia",
+        "South Africa",
+        "United Kingdom"
+      ],
+      "isCorrect": true
+    },
+    {
+      "ts": "2025-10-06T19:26:25.879Z",
+      "difficulty": "easy",
+      "correct": "Switzerland",
+      "selected": "Switzerland",
+      "options": [
+        "Switzerland",
+        "Saudi Arabia",
+        "Czechia",
+        "Greece"
+      ],
+      "isCorrect": true
+    },
+    {
+      "ts": "2025-10-06T19:26:30.241Z",
+      "difficulty": "easy",
+      "correct": "Italy",
+      "selected": "Italy",
+      "options": [
+        "Italy",
+        "Spain",
+        "Greece",
+        "Turkey"
+      ],
+      "isCorrect": true
+    },
+    {
+      "ts": "2025-10-06T19:26:32.325Z",
+      "difficulty": "easy",
+      "correct": "Spain",
+      "selected": "Spain",
+      "options": [
+        "France",
+        "Spain",
+        "Switzerland",
+        "United States"
+      ],
+      "isCorrect": true
+    },
+    {
+      "ts": "2025-10-06T19:26:34.526Z",
+      "difficulty": "easy",
+      "correct": "Denmark",
+      "selected": "Denmark",
+      "options": [
+        "Czechia",
+        "Denmark",
+        "Finland",
+        "Korea, South"
+      ],
+      "isCorrect": true
+    },
+    {
+      "ts": "2025-10-06T19:26:36.377Z",
+      "difficulty": "easy",
+      "correct": "Portugal",
+      "selected": "Portugal",
+      "options": [
+        "Germany",
+        "France",
+        "Belgium",
+        "Portugal"
+      ],
+      "isCorrect": true
+    },
+    {
+      "ts": "2025-10-06T19:26:39.010Z",
+      "difficulty": "easy",
+      "correct": "Canada",
+      "selected": "Canada",
+      "options": [
+        "Israel",
+        "Saudi Arabia",
+        "Canada",
+        "Belgium"
+      ],
+      "isCorrect": true
+    },
+    {
+      "ts": "2025-10-06T19:26:42.694Z",
+      "difficulty": "easy",
+      "correct": "Russia",
+      "selected": "Russia",
+      "options": [
+        "India",
+        "United States",
+        "Russia",
+        "France"
+      ],
+      "isCorrect": true
+    },
+    {
+      "ts": "2025-10-06T19:26:47.762Z",
+      "difficulty": "easy",
+      "correct": "United Kingdom",
+      "selected": "United Kingdom",
+      "options": [
+        "Greece",
+        "Australia",
+        "United Kingdom",
+        "Denmark"
+      ],
+      "isCorrect": true
+    },
+    {
+      "ts": "2025-10-06T19:26:50.346Z",
+      "difficulty": "easy",
+      "correct": "Australia",
+      "selected": "Australia",
+      "options": [
+        "South Africa",
+        "Australia",
+        "United Kingdom",
+        "Portugal"
+      ],
+      "isCorrect": true
+    },
+    {
+      "ts": "2025-10-06T19:26:51.762Z",
+      "difficulty": "easy",
+      "correct": "Israel",
+      "selected": "Turkey",
+      "options": [
+        "Egypt",
+        "Israel",
+        "Ukraine",
+        "Turkey"
+      ],
+      "isCorrect": false
+    },
+    {
+      "ts": "2025-10-06T19:31:00.207Z",
+      "difficulty": "easy",
+      "correct": "Saudi Arabia",
+      "selected": "Saudi Arabia",
+      "options": [
+        "India",
+        "Saudi Arabia",
+        "Switzerland",
+        "Mexico"
+      ],
+      "isCorrect": true
+    },
+    {
+      "ts": "2025-10-06T19:31:05.592Z",
+      "difficulty": "easy",
+      "correct": "China",
+      "selected": "China",
+      "options": [
+        "China",
+        "Czechia",
+        "Canada",
+        "India"
+      ],
+      "isCorrect": true
+    },
+    {
+      "ts": "2025-10-06T19:31:08.625Z",
+      "difficulty": "easy",
+      "correct": "Sweden",
+      "selected": "Finland",
+      "options": [
+        "Finland",
+        "Sweden",
+        "United States",
+        "Egypt"
+      ],
+      "isCorrect": false
+    },
+    {
+      "ts": "2025-10-06T19:31:11.725Z",
+      "difficulty": "easy",
+      "correct": "Mexico",
+      "selected": "Mexico",
+      "options": [
+        "Japan",
+        "France",
+        "Mexico",
+        "India"
+      ],
+      "isCorrect": true
+    },
+    {
+      "ts": "2025-10-06T19:31:15.059Z",
+      "difficulty": "easy",
+      "correct": "Poland",
+      "selected": "Poland",
+      "options": [
+        "Denmark",
+        "Canada",
+        "Poland",
+        "Czechia"
+      ],
+      "isCorrect": true
+    },
+    {
+      "ts": "2025-10-06T19:33:35.862Z",
+      "difficulty": "easy",
+      "correct": "Austria",
+      "selected": "Korea, South",
+      "options": [
+        "United States",
+        "Austria",
+        "Korea, South",
+        "Egypt"
+      ],
+      "isCorrect": false
+    },
+    {
+      "ts": "2025-10-07T07:31:12.487Z",
+      "difficulty": "easy",
+      "correct": "Greece",
+      "selected": "Greece",
+      "options": [
+        "China",
+        "United States",
+        "Egypt",
+        "Greece"
+      ],
+      "isCorrect": true
+    },
+    {
+      "ts": "2025-10-07T07:31:19.270Z",
+      "difficulty": "easy",
+      "correct": "France",
+      "selected": "France",
+      "options": [
+        "France",
+        "India",
+        "United States",
+        "Russia"
+      ],
+      "isCorrect": true
+    },
+    {
+      "ts": "2025-10-07T08:59:41.070Z",
+      "difficulty": "easy",
+      "correct": "Ukraine",
+      "selected": "Ukraine",
+      "options": [
+        "Ukraine",
+        "Poland",
+        "Korea, South",
+        "Italy"
+      ],
+      "isCorrect": true
+    },
+    {
+      "ts": "2025-10-07T08:59:42.604Z",
+      "difficulty": "easy",
+      "correct": "United Kingdom",
+      "selected": "United Kingdom",
+      "options": [
+        "United Kingdom",
+        "Finland",
+        "Greece",
+        "United Arab Emirates"
+      ],
+      "isCorrect": true
+    },
+    {
+      "ts": "2025-10-07T08:59:44.871Z",
+      "difficulty": "easy",
+      "correct": "Greece",
+      "selected": "Greece",
+      "options": [
+        "Finland",
+        "United States",
+        "Egypt",
+        "Greece"
+      ],
+      "isCorrect": true
+    },
+    {
+      "ts": "2025-10-07T08:59:47.039Z",
+      "difficulty": "easy",
+      "correct": "China",
+      "selected": "China",
+      "options": [
+        "China",
+        "Italy",
+        "Greece",
+        "Egypt"
+      ],
+      "isCorrect": true
+    },
+    {
+      "ts": "2025-10-07T08:59:49.155Z",
+      "difficulty": "easy",
+      "correct": "Canada",
+      "selected": "Canada",
+      "options": [
+        "Canada",
+        "France",
+        "Greece",
+        "Denmark"
+      ],
+      "isCorrect": true
+    },
+    {
+      "ts": "2025-10-07T08:59:51.855Z",
+      "difficulty": "easy",
+      "correct": "Denmark",
+      "selected": "Denmark",
+      "options": [
+        "Canada",
+        "Denmark",
+        "Sweden",
+        "China"
+      ],
+      "isCorrect": true
+    },
+    {
+      "ts": "2025-10-07T08:59:53.823Z",
+      "difficulty": "easy",
+      "correct": "Brazil",
+      "selected": "Brazil",
+      "options": [
+        "Spain",
+        "Brazil",
+        "Belgium",
+        "Finland"
+      ],
+      "isCorrect": true
+    },
+    {
+      "ts": "2025-10-07T08:59:56.140Z",
+      "difficulty": "easy",
+      "correct": "India",
+      "selected": "India",
+      "options": [
+        "South Africa",
+        "United Arab Emirates",
+        "Saudi Arabia",
+        "India"
+      ],
+      "isCorrect": true
+    },
+    {
+      "ts": "2025-10-07T08:59:57.907Z",
+      "difficulty": "easy",
+      "correct": "Norway",
+      "selected": "Norway",
+      "options": [
+        "Belgium",
+        "Sweden",
+        "Norway",
+        "Israel"
+      ],
+      "isCorrect": true
+    },
+    {
+      "ts": "2025-10-07T09:00:00.422Z",
+      "difficulty": "easy",
+      "correct": "Ireland",
+      "selected": "Ireland",
+      "options": [
+        "United Arab Emirates",
+        "Saudi Arabia",
+        "Netherlands",
+        "Ireland"
+      ],
+      "isCorrect": true
+    },
+    {
+      "ts": "2025-10-07T09:00:02.542Z",
+      "difficulty": "easy",
+      "correct": "Spain",
+      "selected": "Spain",
+      "options": [
+        "Spain",
+        "Czechia",
+        "France",
+        "Denmark"
+      ],
+      "isCorrect": true
+    },
+    {
+      "ts": "2025-10-07T09:00:05.258Z",
+      "difficulty": "easy",
+      "correct": "Poland",
+      "selected": "Poland",
+      "options": [
+        "Belgium",
+        "Poland",
+        "United Kingdom",
+        "Spain"
+      ],
+      "isCorrect": true
+    },
+    {
+      "ts": "2025-10-07T09:00:07.123Z",
+      "difficulty": "easy",
+      "correct": "Korea, South",
+      "selected": "Korea, South",
+      "options": [
+        "Netherlands",
+        "Korea, South",
+        "United States",
+        "India"
+      ],
+      "isCorrect": true
+    },
+    {
+      "ts": "2025-10-07T09:00:09.443Z",
+      "difficulty": "easy",
+      "correct": "Austria",
+      "selected": "Austria",
+      "options": [
+        "Sweden",
+        "Ireland",
+        "India",
+        "Austria"
+      ],
+      "isCorrect": true
+    },
+    {
+      "ts": "2025-10-07T09:00:11.894Z",
+      "difficulty": "easy",
+      "correct": "Netherlands",
+      "selected": "Netherlands",
+      "options": [
+        "United Kingdom",
+        "Italy",
+        "Austria",
+        "Netherlands"
+      ],
+      "isCorrect": true
+    },
+    {
+      "ts": "2025-10-07T09:00:13.696Z",
+      "difficulty": "easy",
+      "correct": "South Africa",
+      "selected": "South Africa",
+      "options": [
+        "Japan",
+        "Belgium",
+        "Canada",
+        "South Africa"
+      ],
+      "isCorrect": true
+    },
+    {
+      "ts": "2025-10-07T09:00:15.731Z",
+      "difficulty": "easy",
+      "correct": "Portugal",
+      "selected": "Portugal",
+      "options": [
+        "Sweden",
+        "Finland",
+        "Italy",
+        "Portugal"
+      ],
+      "isCorrect": true
+    },
+    {
+      "ts": "2025-10-07T09:00:17.499Z",
+      "difficulty": "easy",
+      "correct": "Argentina",
+      "selected": "Argentina",
+      "options": [
+        "South Africa",
+        "United States",
+        "Argentina",
+        "Saudi Arabia"
+      ],
+      "isCorrect": true
+    },
+    {
+      "ts": "2025-10-07T09:00:19.551Z",
+      "difficulty": "easy",
+      "correct": "Turkey",
+      "selected": "Turkey",
+      "options": [
+        "Greece",
+        "Belgium",
+        "Turkey",
+        "Switzerland"
+      ],
+      "isCorrect": true
+    },
+    {
+      "ts": "2025-10-07T09:00:21.702Z",
+      "difficulty": "easy",
+      "correct": "Sweden",
+      "selected": "Sweden",
+      "options": [
+        "India",
+        "Brazil",
+        "Turkey",
+        "Sweden"
+      ],
+      "isCorrect": true
+    },
+    {
+      "ts": "2025-10-07T09:00:23.689Z",
+      "difficulty": "easy",
+      "correct": "Japan",
+      "selected": "Japan",
+      "options": [
+        "Japan",
+        "Turkey",
+        "Spain",
+        "Russia"
+      ],
+      "isCorrect": true
+    },
+    {
+      "ts": "2025-10-07T09:00:25.455Z",
+      "difficulty": "easy",
+      "correct": "Belgium",
+      "selected": "Belgium",
+      "options": [
+        "Sweden",
+        "Belgium",
+        "Denmark",
+        "Saudi Arabia"
+      ],
+      "isCorrect": true
+    },
+    {
+      "ts": "2025-10-07T09:00:29.422Z",
+      "difficulty": "easy",
+      "correct": "Russia",
+      "selected": "Russia",
+      "options": [
+        "Russia",
+        "Argentina",
+        "Belgium",
+        "Austria"
+      ],
+      "isCorrect": true
+    },
+    {
+      "ts": "2025-10-07T09:01:24.278Z",
+      "difficulty": "hard",
+      "correct": "Benin",
+      "selected": "Benin",
+      "options": [
+        "San Marino",
+        "Andorra",
+        "Benin",
+        "Marshall Islands"
+      ],
+      "isCorrect": true
+    },
+    {
+      "ts": "2025-10-07T09:01:27.578Z",
+      "difficulty": "hard",
+      "correct": "Palau",
+      "selected": "Palau",
+      "options": [
+        "Palau",
+        "Antigua and Barbuda",
+        "Marshall Islands",
+        "Bahrain"
+      ],
+      "isCorrect": true
+    },
+    {
+      "ts": "2025-10-07T09:01:30.678Z",
+      "difficulty": "hard",
+      "correct": "Luxembourg",
+      "selected": "Luxembourg",
+      "options": [
+        "Gambia",
+        "Vanuatu",
+        "Grenada",
+        "Luxembourg"
+      ],
+      "isCorrect": true
+    },
+    {
+      "ts": "2025-10-07T09:01:38.196Z",
+      "difficulty": "hard",
+      "correct": "Bahamas",
+      "selected": "Bahamas",
+      "options": [
+        "Nauru",
+        "Bahamas",
+        "Vanuatu",
+        "Saint Vincent and the Grenadines"
+      ],
+      "isCorrect": true
+    },
+    {
+      "ts": "2025-10-07T09:01:42.931Z",
+      "difficulty": "hard",
+      "correct": "Dominica",
+      "selected": "Dominica",
+      "options": [
+        "Dominica",
+        "Monaco",
+        "Kiribati",
+        "Comoros"
+      ],
+      "isCorrect": true
+    },
+    {
+      "ts": "2025-10-07T09:01:46.382Z",
+      "difficulty": "hard",
+      "correct": "Gambia",
+      "selected": "Grenada",
+      "options": [
+        "Gambia",
+        "Palau",
+        "Tuvalu",
+        "Grenada"
+      ],
+      "isCorrect": false
+    },
+    {
+      "ts": "2025-10-07T09:01:51.431Z",
+      "difficulty": "hard",
+      "correct": "Marshall Islands",
+      "selected": "Nauru",
+      "options": [
+        "Marshall Islands",
+        "Nauru",
+        "Timor-Leste",
+        "Guinea"
+      ],
+      "isCorrect": false
+    },
+    {
+      "ts": "2025-10-07T09:01:54.533Z",
+      "difficulty": "hard",
+      "correct": "Belize",
+      "selected": "Belize",
+      "options": [
+        "Palau",
+        "Andorra",
+        "Eswatini",
+        "Belize"
+      ],
+      "isCorrect": true
+    },
+    {
+      "ts": "2025-10-07T09:01:56.898Z",
+      "difficulty": "hard",
+      "correct": "Malta",
+      "selected": "Malta",
+      "options": [
+        "Malta",
+        "Guinea-Bissau",
+        "Bahrain",
+        "Bosnia and Herzegovina"
+      ],
+      "isCorrect": true
+    },
+    {
+      "ts": "2025-10-07T09:01:59.531Z",
+      "difficulty": "hard",
+      "correct": "Suriname",
+      "selected": "Timor-Leste",
+      "options": [
+        "Palau",
+        "Timor-Leste",
+        "Grenada",
+        "Suriname"
+      ],
+      "isCorrect": false
+    },
+    {
+      "ts": "2025-10-07T09:02:02.566Z",
+      "difficulty": "hard",
+      "correct": "Eswatini",
+      "selected": "Eswatini",
+      "options": [
+        "Eswatini",
+        "Antigua and Barbuda",
+        "Palau",
+        "Liberia"
+      ],
+      "isCorrect": true
+    },
+    {
+      "ts": "2025-10-07T09:02:05.868Z",
+      "difficulty": "hard",
+      "correct": "Lesotho",
+      "selected": "Lesotho",
+      "options": [
+        "Marshall Islands",
+        "Lesotho",
+        "Mauritius",
+        "Saint Kitts and Nevis"
+      ],
+      "isCorrect": true
+    },
+    {
+      "ts": "2025-10-07T10:43:00.124Z",
+      "difficulty": "easy",
+      "correct": "New Zealand",
+      "selected": "Poland",
+      "options": [
+        "Poland",
+        "New Zealand",
+        "United States",
+        "Austria"
+      ],
+      "isCorrect": false
+    },
+    {
+      "ts": "2025-10-07T10:43:04.207Z",
+      "difficulty": "easy",
+      "correct": "Greece",
+      "selected": "Austria",
+      "options": [
+        "United States",
+        "Saudi Arabia",
+        "Austria",
+        "Greece"
+      ],
+      "isCorrect": false
+    },
+    {
+      "ts": "2025-10-07T10:43:07.823Z",
+      "difficulty": "easy",
+      "correct": "Sweden",
+      "selected": "Japan",
+      "options": [
+        "Canada",
+        "South Africa",
+        "Japan",
+        "Sweden"
+      ],
+      "isCorrect": false
+    }
+  ],
+  "difficulty": "easy",
+  "normal": {
+    "easy": {
+      "played": 57,
+      "correct": 49
+    },
+    "medium": {
+      "played": 23,
+      "correct": 20
+    },
+    "hard": {
+      "played": 54,
+      "correct": 41
+    },
+    "total": {
+      "played": 134,
+      "correct": 110
+    }
+  },
+  "timed": {
+    "easy": {
+      "plays": 21,
+      "best": 23,
+      "total": 320
+    },
+    "medium": {
+      "plays": 3,
+      "best": 11,
+      "total": 26
+    },
+    "hard": {
+      "plays": 5,
+      "best": 14,
+      "total": 61
+    },
+    "total": {
+      "plays": 29,
+      "best": 23,
+      "total": 407
+    }
+  },
+  "decks": {
+    "easy": [
+      "fi",
+      "ae",
+      "at",
+      "ru",
+      "it",
+      "au",
+      "cn",
+      "ar",
+      "sa",
+      "nz",
+      "gr",
+      "se",
+      "gb",
+      "ch",
+      "fr",
+      "es",
+      "ca",
+      "za",
+      "cz",
+      "il",
+      "kr",
+      "pt",
+      "be",
+      "pl",
+      "dk",
+      "de",
+      "no",
+      "tr",
+      "mx",
+      "ie",
+      "br",
+      "in",
+      "eg",
+      "ua",
+      "jp",
+      "nl",
+      "us"
+    ],
+    "medium": [
+      "ec",
+      "sv",
+      "cy",
+      "do",
+      "om",
+      "al",
+      "py",
+      "am",
+      "ni",
+      "af",
+      "zw",
+      "cr",
+      "kp",
+      "cf",
+      "mz",
+      "hr",
+      "ng",
+      "rs",
+      "ye",
+      "si",
+      "sg",
+      "ma",
+      "lt",
+      "na",
+      "co",
+      "jm",
+      "np",
+      "sn",
+      "kz",
+      "tm",
+      "iq",
+      "sd",
+      "my",
+      "ci",
+      "uy",
+      "hn",
+      "ug",
+      "pa",
+      "bg",
+      "ht",
+      "mk",
+      "tj",
+      "ph",
+      "cl",
+      "ml",
+      "ve",
+      "pg",
+      "pk",
+      "sl",
+      "ir",
+      "td",
+      "mg",
+      "kh",
+      "by",
+      "bd",
+      "hu",
+      "is",
+      "lv",
+      "az",
+      "pe",
+      "rw",
+      "kg",
+      "et",
+      "cu",
+      "cg",
+      "ao",
+      "gh",
+      "md",
+      "ke",
+      "me",
+      "cd",
+      "mm",
+      "ro",
+      "sk",
+      "ee",
+      "vn",
+      "th",
+      "ss",
+      "tn",
+      "gt",
+      "id",
+      "sy",
+      "ly",
+      "dz",
+      "cm",
+      "jo",
+      "uz",
+      "ge",
+      "ne",
+      "tz",
+      "mw",
+      "lk",
+      "zm",
+      "tt"
+    ],
+    "hard": [
+      "mr",
+      "vc",
+      "ga",
+      "tv",
+      "mv",
+      "ws",
+      "lu",
+      "la",
+      "ki",
+      "gd",
+      "lc",
+      "vu",
+      "fm",
+      "cv",
+      "mn",
+      "km",
+      "sm",
+      "bh",
+      "bi",
+      "kn",
+      "gq",
+      "gn",
+      "bn",
+      "bb",
+      "dm",
+      "sr",
+      "er",
+      "bf",
+      "gy",
+      "lb",
+      "va",
+      "bs",
+      "pw",
+      "qa",
+      "mu",
+      "sb",
+      "mh",
+      "gw",
+      "ls",
+      "gm",
+      "mc",
+      "st",
+      "bw",
+      "sz",
+      "nr",
+      "tl",
+      "so",
+      "to",
+      "mt",
+      "lr",
+      "sc",
+      "ad",
+      "fj",
+      "li",
+      "bz",
+      "kw",
+      "tg",
+      "bj",
+      "ba",
+      "dj",
+      "ag",
+      "bo",
+      "bt"
+    ]
+  },
+  "deckPos": {
+    "easy": 25,
+    "medium": 64,
+    "hard": 18
+  }
+}

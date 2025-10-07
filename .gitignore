@@ -1,0 +1,12 @@
+# Ignore macOS/iOS and Scriptable-generated files
+.DS_Store
+Thumbs.db
+
+# Scriptable runtime files (user-generated)
+FlagQuiz/cache/
+FlagQuiz/state.json
+FlagQuiz/countries.json
+
+# Backup or temp files
+*.tmp
+*.bak

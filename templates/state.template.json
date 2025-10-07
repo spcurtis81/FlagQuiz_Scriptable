@@ -1,0 +1,19 @@
+{
+  "createdAt": "",
+  "totalPlayed": 0,
+  "correct": 0,
+  "streak": 0,
+  "bestStreak": 0,
+  "normal": {
+    "easy": { "played": 0, "correct": 0 },
+    "medium": { "played": 0, "correct": 0 },
+    "hard": { "played": 0, "correct": 0 },
+    "total": { "played": 0, "correct": 0 }
+  },
+  "timed": {
+    "easy": { "plays": 0, "best": 0, "total": 0 },
+    "medium": { "plays": 0, "best": 0, "total": 0 },
+    "hard": { "plays": 0, "best": 0, "total": 0 },
+    "total": { "plays": 0, "best": 0, "total": 0 }
+  }
+}

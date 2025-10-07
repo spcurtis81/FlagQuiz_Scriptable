@@ -1,0 +1,5 @@
+[
+  { "name": "United Kingdom", "iso2": "gb", "difficulty": "easy" },
+  { "name": "France", "iso2": "fr", "difficulty": "easy" },
+  { "name": "Japan", "iso2": "jp", "difficulty": "medium" }
+]
