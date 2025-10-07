@@ -9,4 +9,6 @@ FlagQuiz/countries.json
 
 # Backup or temp files
 *.tmp
-*.bak
+*.bakcountries.json
+state.json
+cache/
